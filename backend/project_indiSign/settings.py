@@ -28,11 +28,9 @@ SECRET_KEY = os.environ['SECRET_KEY']
 DEBUG = os.getenv('DEBUG', 'False').lower() == 'true'
 
 ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.getenv(
-        'ALLOWED_HOST', 'localhost, 127.0.0.1'
-    ).split(',')
-    if host.strip()
+    'localhost',
+    '127.0.0.1',
+    'indisign-backend.onrender.com',
 ]
 print("Environment Value:", os.getenv('ALLOWED_HOSTS'), flush=True)
 print("Configured Allowed Hosts:", ALLOWED_HOSTS, flush=True)
