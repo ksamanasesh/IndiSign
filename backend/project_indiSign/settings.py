@@ -34,7 +34,8 @@ ALLOWED_HOSTS = [
     ).split(',')
     if host.strip()
 ]
-
+print("Environment Value:", os.getenv('ALLOWED_HOSTS'), flush=True)
+print("Configured Allowed Hosts:", ALLOWED_HOSTS, flush=True)
 
 # Application definition
 
