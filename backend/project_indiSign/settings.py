@@ -32,7 +32,7 @@ ALLOWED_HOST = [
     for host in os.getenv(
         'ALLOWED_HOST', 'localhost, 127.0.0.1'
     ).split(',')
-    if host.split()
+    if host.strip()
 ]
 
 
