@@ -2,8 +2,8 @@ import { useState } from 'react'
 import Navbar from './components/Navbar';
 import ImageUpload from './components/ImageUpload';
 import PredictionResult from './components/PredictionResult';
-import About from './components/about';
-import Footer from './components/footer';
+import About from './components/About';
+import Footer from './components/Footer';
 import './App.css'
 
 const API_URL = import.meta.env.VITE_API_URL;
